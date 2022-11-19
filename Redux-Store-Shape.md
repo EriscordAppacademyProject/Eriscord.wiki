@@ -1,3 +1,4 @@
+```
 store = {
     sessionUser:{
         id,
@@ -72,3 +73,4 @@ store = {
         }
     }
 }
+```
