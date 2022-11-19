@@ -1,0 +1,113 @@
+# User Stories:
+## Users
+
+### Sign Up
+
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+  * When I'm on the `/signup` page:
+    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+    * I would like the website to log me in upon successful completion of the sign-up form.
+      * So that I can seamlessly access the site's functionality
+  * When I enter invalid data on the sign-up form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * So that I can try again without needing to refill forms I entered valid data into.
+
+### Log in
+
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+  * When I'm on the `/login` page:
+    * I would like to be able to enter my email and password on a clearly laid out form.
+    * I would like the website to log me in upon successful completion of the log-in form.
+      * So that I can seamlessly access the site's functionality
+  * When I enter invalid data on the log-in form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+      * So that I can try again without needing to refill forms I entered valid data into.
+
+### Demo User
+
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on either the `/signup` or `/login` pages:
+    * I can click on a Demo User button to log me in and allow me access as a normal user.
+      * So that I can test the site's features and functionality without needing to stop and enter credentials.
+
+### Log Out
+
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+  * While on any page of the site:
+    * I can log out of my account and be redirected to Eriscord home page.
+      * So that I can easily log out to keep my information secure.
+
+## Server
+
+### Create Server
+
+* As a logged in user, I want to be able to create new server.
+  * When I click the add new server button:
+    * I can create and submit a new server form by providing a server icon and name.
+
+
+### Viewing Server
+
+* As a logged in user, I want to be able to view all servers I joined through server menu
+
+* As a logged in user, I want to be able to view a specific Server and its associated channels.
+  * When I'm on the `channels/:serverId/:channelId` page:
+    * I can view the content of all the channel messages.
+      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the server.
+
+### Updating Server
+
+* As a logged in user, I want to be able to edit my Server by clicking the server icon at the top of the channel section.
+  * When I'm on the update server form:
+    * I can click "Setting" to make permanent changes to Server I have posted.
+      * I can update the name and logo for my Server.
+
+### Deleting Server
+
+* As a logged in user, I want to be able to delete my Server by clicking the server icon at the top of the channel section.
+    * I can click "Delete Server" to permanently delete a Server I have posted.
+
+## Channel
+
+### Create Channels
+
+* As a logged in user, I want to be able to create new channels for a server i own.
+  * When I click the add new channel button:
+    * I can create and submit a new channel form by providing a channel name.
+
+
+### Viewing Channels
+
+* As a logged in user, I want to be able to view all channels for servers I joined through channel menu
+
+* As a logged in user, I want to be able to view a specific channel.
+  * When I'm on the `channels/:serverId/:channelId` page:
+    * I can view the content of all the channel messages.
+      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the channel.
+
+### Updating Channels
+
+* As a logged in user, I want to be able to edit my channels by clicking the edit icon next to my channel name.
+  * When I'm on the update channel form:
+      * I can update the name and topic for my channel.
+
+### Deleting Channels
+
+* As a logged in user, I want to be able to edit my channels by clicking the edit icon next to my channel name.
+  * When I'm on the update channel form:
+      * I can click "Delete Channel" to permanently delete a Channel I have posted.
+
+
+## Live chat:
+### Viewing and sending channel messages
+
+* As a logged in user, I want to be able to view and send channel messages for a specific channel.
+    * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the channel.
+
+
+## Direct messages:
+### Viewing and sending direct messages
+
+* As a logged in user, I want to be able to view and send direct messages to my friends.
+    * i can send messages through Direct Messages server or Server members menu.
+    * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the channel.
