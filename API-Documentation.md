@@ -28,3 +28,9 @@
 * Update a specific channel's information
 ### DELETE/:serverId/ChannelId
 * Delete a server from a channel
+
+## Web routes:
+### landing page: '/'
+### directs you to login or sign up
+### Get channel from public server: 'channels/:serverId/:channelId'
+### all servers auto direct you to the first channel
