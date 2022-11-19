@@ -1,6 +1,6 @@
 # Welcome to the Eriscord (Discord clone) wiki!
 
-## [API Documentation]
+## [API Documentation](https://github.com/EriscordAppacademyProject/Eriscord/wiki/API-Documentation)
 API routes used to interact with the database.
 
 ## [Database Schema](https://github.com/EriscordAppacademyProject/Eriscord/wiki/Database-Schema)
