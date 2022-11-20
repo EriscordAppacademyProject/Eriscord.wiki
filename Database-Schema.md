@@ -1,1 +1,1 @@
-<img width="742" alt="Eriscord_dbdiagram" src="">
+<img width="742" alt="Eriscord_dbdiagram" src="https://github.com/EriscordAppacademyProject/Eriscord/blob/main/app/eriscord_schema.png">
