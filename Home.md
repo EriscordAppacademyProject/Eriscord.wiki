@@ -5,6 +5,7 @@ API routes used to interact with the database.
 
 ## [Database Schema](https://github.com/EriscordAppacademyProject/Eriscord/wiki/Database-Schema)
 Schema of the SQlite3 database.
+<img width="742" alt="Eriscord_dbdiagram" src="https://github.com/EriscordAppacademyProject/Eriscord/blob/main/app/eriscord_schema.png">
 
 ## [Feature List](https://github.com/EriscordAppacademyProject/Eriscord/wiki/Feature-List)
 Details on the app features.
