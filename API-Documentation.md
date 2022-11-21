@@ -4,14 +4,22 @@
 ### POST/session/new
 
 ## MESSAGES, DMs (CR)
-### GET /:channelId/messages
+### GET '/channels/<int:channel_id>'
 * Loads all messages for a given channel
-### POST/:channelId/messages
+### POST'/channels/<int:channel_id>'
 * Adds a message to a given channel
+### POST '/dms/<int:server_id>'
+*Adds a DM to a DM server
+### GET '/dms/<int:channel_id>'
+* Loads all messages for a given DM Server
 
 ## SERVERS(CURD)
-### GET/:UserID/joinedServers
-* Return all the servers a given user belongs to
+### GET'servers/<int:server_id>'
+* Return a specific server
+### GET 'servers/regular'
+*returns all regular (non-DM) servers
+### GET 'servers/DM'
+*returns all DM servers
 ### POST/Servers/new
 * Create new server
 ### PUT/Servers/:id
